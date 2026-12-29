@@ -8,7 +8,7 @@ We welcome and encourage contributors of all skill levels, and we are committed
 to making sure your participation is inclusive, enjoyable, and rewarding. If
 you have never contributed to an open source project before, we are a good
 place to start, and we will make sure you are supported every step of the way.
-If you have **any** questions, please ask!!
+If you have **any** questions, please ask!
 
 You can see an overview of the project and the process we have gone through in
 developing Field-TM so far in these
