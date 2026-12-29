@@ -14,7 +14,7 @@ You can see an overview of the project and the process we have gone through in
 developing Field-TM so far in these
 [slides][1]
 
-Furthermore, there are many ways to contribute to the
+Furthermore, there are many ways to contribute to the 
 **Field Tasking Manager (Field-TM)**, which includes:
 
 ## Testing
